@@ -1,5 +1,3 @@
-## Lachlan's Notes
-
 Recommended file structure
 
 - (root)

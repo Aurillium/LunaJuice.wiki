@@ -25,8 +25,7 @@
 2. Rules evaluated to determine behaviour
 3. (?) Create logging thread with input data (communicate with throughout)
 4. (?) Call additional pre-call hooks
-5. (?) Call wrapper hooks
-  - Call original function
+5. (?) Call wrapper hooks (original function in middle)
 6. (?) Call post-call hooks
 7. (?) Pass return data and any changes to logging thread
 7. Exit hook

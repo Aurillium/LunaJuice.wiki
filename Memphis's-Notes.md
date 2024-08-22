@@ -1,18 +1,18 @@
-# Memphis's Notes
-
 ## Persistence
 
 - We could persist as a DLL but a lot of work is required to load it
-- Compiling the payload to shellcode that can load itself would work better
+- Compiling the payload to shellcode that can load itself would work better, however may be difficult
 
 ## TODO
+
+*Plans page more up to date and organised until there is a roadmap*
 
 - [x] Integrate with event viewer
 - [x] LogRhythm MPE rules
 - [x] Limit debug outputs to when debugging mode is active
 - [ ] Add a mode to the DLL to watch but not affect any functionality
-- [ ] Add a mode to the injector to not drop privileges
-- [ ] Function logging regardless of argument type
+- [ ] Add a mode to the injector to drop privileges
+- [x] Function logging regardless of argument type
 - [ ] Process tree persistence (lowest priority)
 - [ ] Control functions to change tracking dynamically (lowest priority)
 - [ ] Rewrite LunaJuice in C++ (will be neater and consistent) (lowest priority)

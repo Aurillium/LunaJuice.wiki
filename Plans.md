@@ -1,4 +1,3 @@
-# Plans
 
 - Stabilise hooking
   - Potentially move to library such as PolyHook

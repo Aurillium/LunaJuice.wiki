@@ -1,4 +1,3 @@
-
 - Stabilise hooking
   - Potentially move to library such as PolyHook
 - Improve performance
@@ -10,6 +9,7 @@
   - At the moment it mostly uses C++ calls
 - RPC
   - RPC control over implants for dynamic loading / updates / command & control
+  - Should not be necessary to run, just an enhancement
 - Support for modules
   - Load individual functions dynamically and connect to hooks
   - Allows the ability to create quick actions

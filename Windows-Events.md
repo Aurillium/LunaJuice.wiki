@@ -1,4 +1,3 @@
-# Windows Events
 
 All events recorded by LunaJuice get sent to the Windows Event Log. To keep LunaJuice light and portable, no message text file is installed on the system, however one does exist in LunaLib's source for you to compile yourself if you wish. The following page outlines the fields for each type of event.
 

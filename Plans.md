@@ -7,6 +7,8 @@
 - Log suppression
   - Equal events should not log twice, but should have quantity specifier
   - Log every second, and process / check for duplicates that can be grouped
+- Rewrite loader in C++
+  - At the moment it mostly uses C++ calls
 - RPC
   - RPC control over implants for dynamic loading / updates / command & control
 - Support for modules

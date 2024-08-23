@@ -1,12 +1,15 @@
 - Stabilise hooking
   - Potentially move to library such as PolyHook
+  - When loaded, sign the instance (PID + time started?) with a key from loader
+    - LunaLib, when loaded, will check this signature and if it didn't sign the instance, load anyway
+    - If it did sign the instance, logging should be set up already
 - Improve performance
   - Do log processing in separate thread so main code not interrupted
 - Log suppression
   - Equal events should not log twice, but should have quantity specifier
   - Log every second, and process / check for duplicates that can be grouped
-- Rewrite loader in C++
-  - At the moment it mostly uses C++ calls
+- Configuration
+  - Allow data to be passed in at entry
 - RPC
   - RPC control over implants for dynamic loading / updates / command & control
   - Should not be necessary to run, just an enhancement

@@ -11,6 +11,7 @@
 - Configuration
   - Allow data to be passed in at entry
 - RPC
+  - Check for SHARED_GLOBAL_NAME and SHARED_SESSION_NAME on init, delete these as they may be deployed to mislead LunaJuice
   - RPC control over implants for dynamic loading / updates / command & control
   - Should not be necessary to run, just an enhancement
 - Support for modules

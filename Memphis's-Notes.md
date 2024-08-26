@@ -14,9 +14,9 @@
 - [x] Integrate with event viewer
 - [x] LogRhythm MPE rules
 - [x] Limit debug outputs to when debugging mode is active
-- [ ] Add a mode to the DLL to watch but not affect any functionality
-- [ ] Add a mode to the injector to drop privileges
+- [x] Add a mode to the DLL to watch but not affect any functionality
+- [x] Add a mode to the injector to drop privileges
 - [x] Function logging regardless of argument type
 - [ ] Process tree persistence (lowest priority)
 - [ ] Control functions to change tracking dynamically (lowest priority)
-- [ ] Rewrite LunaJuice in C++ (will be neater and consistent) (lowest priority)
+- [x] Rewrite LunaJuice in C++ (will be neater and consistent) (lowest priority)

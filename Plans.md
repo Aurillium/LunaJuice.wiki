@@ -35,5 +35,14 @@
 7. (?) Pass return data and any changes to logging thread
 7. Exit hook
 
+### Load
+
+1. Check if RPC mode
+2. If RPC mode, check for implant name
+   1. If implant name, start RPC connection
+3. If not RPC mode, try load
+   1. Go through injection flow
+
+
 ## To Consider
 - Do we record what gets changed by pre/post-call hooks too?

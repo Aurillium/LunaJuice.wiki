@@ -3,15 +3,15 @@
   - When loaded, sign the instance (PID + time started?) with a key from loader
     - LunaLib, when loaded, will check this signature and if it didn't sign the instance, load anyway
     - If it did sign the instance, logging should be set up already
+      - In this case, ID is passed back to loader so monitoring/control can begin
 - Improve performance
   - Do log processing in separate thread so main code not interrupted
 - Log suppression
   - Equal events should not log twice, but should have quantity specifier
   - Log every second, and process / check for duplicates that can be grouped
-- Configuration
-  - Allow data to be passed in at entry
 - RPC
   - Check for SHARED_GLOBAL_NAME and SHARED_SESSION_NAME on init, delete these as they may be deployed to mislead LunaJuice
+  - Authentication via keys shared on injection
   - RPC control over implants for dynamic loading / updates / command & control
   - Should not be necessary to run, just an enhancement
 - Support for modules

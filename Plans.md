@@ -1,5 +1,6 @@
 - Stabilise hooking
   - When loaded, sign the instance (PID + time started?) with a key from loader
+    - Hook LoadLibraryA/W functions so they can check if LunaJuice is going to be loaded, and if so deny it unless there is authentication
     - LunaLib, when loaded, will check this signature and if it didn't sign the instance, load anyway
     - If it did sign the instance, logging should be set up already
       - In this case, ID is passed back to loader so monitoring/control can begin

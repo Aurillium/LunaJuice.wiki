@@ -9,7 +9,7 @@
   - Equal events should not log twice, but should have quantity specifier
   - Log every second, and process / check for duplicates that can be grouped
 - RPC
-  - Check for SHARED_GLOBAL_NAME and SHARED_SESSION_NAME on init, delete these as they may be deployed to mislead LunaJuice
+  - Check for `SHARED_GLOBAL_NAME` and `SHARED_SESSION_NAME` on init, delete these as they may be deployed to mislead LunaJuice
   - Authentication via keys shared on injection
   - RPC control over implants for dynamic loading / updates / command & control
   - Should not be necessary to run, just an enhancement

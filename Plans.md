@@ -1,5 +1,4 @@
 - Stabilise hooking
-  - Potentially move to library such as PolyHook
   - When loaded, sign the instance (PID + time started?) with a key from loader
     - LunaLib, when loaded, will check this signature and if it didn't sign the instance, load anyway
     - If it did sign the instance, logging should be set up already
@@ -14,6 +13,7 @@
   - Authentication via keys shared on injection
   - RPC control over implants for dynamic loading / updates / command & control
   - Should not be necessary to run, just an enhancement
+    - Unsure if this is doable
 - Support for modules
   - Load individual functions dynamically and connect to hooks
   - Allows the ability to create quick actions

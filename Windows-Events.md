@@ -32,7 +32,10 @@ In addition to this, each event defines its own fields as listed below.
 
 ### Function Call (259)
 
-*To be implemented*
+6. The signature and data sent to the call, for example:
+```
+NTSTATUS NTAPI NtReadFile(IN HANDLE FileHandle = 0x0000000000000E8C, IN HANDLE Event OPTIONAL = 0x0000000000000000, IN PIO_APC_ROUTINE ApcRoutine OPTIONAL = ????, IN PVOID ApcContext OPTIONAL = 0x0000526B00690460, OUT PIO_STATUS_BLOCK IoStatusBlock = ????, OUT PVOID Buffer = 0x0000526B006BF000, IN ULONG Length = 0x00001000, IN PLARGE_INTEGER ByteOffset OPTIONAL = ????, IN PULONG Key OPTIONAL = NULL)
+```
 
 ### Spoofed Parent PID (260)
 

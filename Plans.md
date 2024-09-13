@@ -23,6 +23,17 @@
   - Loaded functions can be executed to mitigate threats
   - Rules can define logging behaviour
 
+### Python Hooking
+
+In the loader, take Python hooks as a file input:
+```python
+# EXPR: a_sus_function
+def my_wonderful_hook(a, b, c):
+    builtins.print(globals.cool_variable)
+    return original(a, b, c)
+```
+In the parser, parse line by line and take note of indents. When the indent gets below the function indent, stop parsing and add a null byte. Pass this buffer into the functions.
+
 ## Flows
 
 ### Hook

@@ -34,6 +34,20 @@ def my_wonderful_hook(a, b, c):
 ```
 In the parser, parse line by line and take note of indents. When the indent gets below the function indent, stop parsing and add a null byte. Pass this buffer into the functions.
 
+### Commandline Spoofing
+https://medium.com/@s12deff/command-line-spoofing-64ea1ef3f536
+
+(Hook thread resume)
+1. Use thread handle to get process handle
+2. Read process memory of commandline arguments (same technique as article)
+3. Compare to OS-reported arguments
+
+Alternatives:
+- Hook write process memory - very high volume
+
+Ways around detection:
+- After resuming the thread the malicious process could try clean up now that the process has the arguments, but not sure how this would work in practice and could be prevented by blocking ResumeThread until the checks pass
+
 ## Flows
 
 ### Hook

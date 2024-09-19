@@ -1,3 +1,5 @@
+- LunaAPI
+  - Add client and server stubs for the RPC to sync both sides of the protocol
 - Stabilise hooking
   - When loaded, sign the instance (PID + time started?) with a key from loader
     - Hook LoadLibraryA/W functions so they can check if LunaJuice is going to be loaded, and if so deny it unless there is authentication
